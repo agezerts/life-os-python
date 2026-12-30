@@ -38,31 +38,6 @@ cd life-os-python
 
 python main.py
 
-💻 Example Output
-
-================================================
-              LIFE OS v1.0
-          PERSONAL LIFE SYSTEM
-================================================
-
-Welcome to LIFE OS!
-
-Enter your name: Sergey
-Enter your age: 17
-Your main goal: Learn Python
-
-================================================
-                 USER PROFILE
-================================================
-
-Name: Sergey
-Age: 17
-Main goal: Learn Python
-
-================================================
-           YOUR JOURNEY STARTS NOW!
-================================================
-
 🗺️ Future Development
 
 Planned features:
